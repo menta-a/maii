@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Maii</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="assets/favicon.png" type="image/png" rel="icon">
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #f8f8f8;
+                margin: 0;
+                padding: 0;
+            }
+            .search {
+                text-align: center;
+                margin-top: 100px;
+            }
+            .search h1 {
+                font-size: 48px;
+                color: #333;
+            }
+            .search form {
+                margin-top: 20px;
+            }
+            .search input[type="text"] {
+                width: 400px;
+                padding: 10px;
+                font-size: 16px;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+            }
+            .search input[type="submit"] {
+                padding: 10px 20px;
+                font-size: 16px;
+                color: #fff;
+                background-color: #c85b5b;
+                border: none;
+                border-radius: 4px;
+                cursor: pointer;
+            }
+            .upper {
+                display: flex;
+                justify-content: center;
+                margin-top: 50px;
+            }
+            .img {
+                position: fixed;
+                left: 42%;
+            }
+            .adv_search {
+                position: fixed;
+                right: 42%;
+            }
+            .img a, .adv_search a {
+                text-decoration: none;
+                color: #f44242;
+                font-size: 18px;
+            }
+            .img a:hover, .adv_search a:hover {
+                text-decoration: underline;
+            }
+            .images {
+                display: flex;
+                justify-content: center;
+                margin-top: 20px;
+            }
+            .img1 {
+                position:fixed;
+                bottom: 0px;
+                left: 0px;
+            }
+            .img2 {
+                position:fixed;
+                bottom: 0px;
+                right: 20px;
+            }
+            .img3 {
+                position:fixed;
+                bottom: 0px;
+                left: 40%;
+            }
+            .audio {
+                position: fixed;
+                top: 15px;
+                left: 11%;
+                transform: translateX(-50%);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="search">
+            <h1>Maii</h1>
+            <form action="https://google.com/search">
+                <input type="text" name="q">
+                <input type="submit" value="Search">
+                <input type="submit" value="I'm Feeling Lucky" formaction="https://www.google.com/">
+            </form>
+        </div>
+        <div class="upper">
+            <header class="img adv_search">
+                <div class="img">
+                    <a href="assets/index2.html" aria-label="Search Images" target="_top" >Images</a>
+                </div>
+                <div class="adv_search">
+                    <a href="https://google.com/search" aria-label="Advanced Search" target="_top">Advanced Search</a>
+                </div>
+            </header>
+        <div class="images">
+            <img src="assets/img1.png" alt="Image 1" width="450" class="img1">
+            <img src="assets/img2.png" alt="Image 2" width="450" class="img2">
+            <img src="assets/img3.png" alt="Image 3" width="400" class="img3">
+        </div>
+        <div class="audio">
+            <audio controls autoplay= loop>
+                <source src="assets/main.mp3" type="audio/mp3">
+            </audio>
+        </div>
+    </body>
+</html>
+
